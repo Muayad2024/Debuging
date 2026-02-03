@@ -7,7 +7,7 @@ void OperatorExamples()
     width++;
 
     int height = 2 + 4;
-    int area = width * height; // it is 24
+    int area = width * height;
     Console.WriteLine(area);
 
     string result = "The area";
